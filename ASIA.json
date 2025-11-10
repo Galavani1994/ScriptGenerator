@@ -1,0 +1,271 @@
+[
+  {
+    "id": 100,
+    "country": "افغانستان (AFGHANISTAN)",
+    "provinces": [
+      { "province": "کابل (Kabul)", "cities": ["کابل", "چاریکار", "پغمان", "جلال‌آباد"] },
+      { "province": "هرات (Herat)", "cities": ["هرات", "غوریان", "اسلام‌قلعه", "تیرپول"] },
+      { "province": "قندهار (Kandahar)", "cities": ["قندهار", "اسپین‌بولدک", "ارغنداب"] },
+      { "province": "مزارشریف (Mazar-e Sharif)", "cities": ["مزارشریف", "بلخ", "دولت‌آباد"] },
+      { "province": "کندز (Kunduz)", "cities": ["کندز", "امام صاحب"] }
+    ]
+  },
+  {
+    "id": 101,
+    "country": "ارمنستان (ARMENIA)",
+    "provinces": [
+      { "province": "ایروان (Yerevan)", "cities": ["ایروان", "آرتاشات", "واغارشاپات"] },
+      { "province": "گیومری (Gyumri)", "cities": ["گیومری", "آرتاشات"] }
+    ]
+  },
+  {
+    "id": 102,
+    "country": "آذربایجان (AZERBAIJAN)",
+    "provinces": [
+      { "province": "باکو (Baku)", "cities": ["باکو", "سومقاییت", "خردالان"] },
+      { "province": "گنجا (Ganja)", "cities": ["گنجا", "مینگه‌چویر"] },
+      { "province": "نخجوان (Nakhchivan)", "cities": ["نخجوان", "جلفا"] }
+    ]
+  },
+  {
+    "id": 103,
+    "country": "بحرین (BAHRAIN)",
+    "provinces": [
+      { "province": "منامه (Manama)", "cities": ["منامه", "محرق", "رفاع", "الحدی", "عیسی تاون"] }
+    ]
+  },
+  {
+    "id": 104,
+    "country": "بنگلادش (BANGLADESH)",
+    "provinces": [
+      { "province": "داکا (Dhaka)", "cities": ["داکا", "میرپور", "گولشان", "موهخالی"] },
+      { "province": "چیتاگونگ (Chittagong)", "cities": ["چیتاگونگ", "کاکس‌بازار"] },
+      { "province": "خولنا (Khulna)", "cities": ["خولنا", "جسوره"] }
+    ]
+  },
+  {
+    "id": 105,
+    "country": "بوتان (BHUTAN)",
+    "provinces": [
+      { "province": "تیمفو (Thimphu)", "cities": ["تیمفو", "پارو", "پوناخا"] },
+      { "province": "ترونگسا (Trongsa)", "cities": ["ترونگسا", "وانگدوه"] }
+    ]
+  },
+  {
+    "id": 106,
+    "country": "برونئی (BRUNEI)",
+    "provinces": [
+      { "province": "بندر سری بگاوان (Bandar Seri Begawan)", "cities": ["بندر سری بگاوان", "جروم", "کیولاپ"] }
+    ]
+  },
+  {
+    "id": 107,
+    "country": "کامبوج (CAMBODIA)",
+    "provinces": [
+      { "province": "پنوم‌پن (Phnom Penh)", "cities": ["پنوم‌پن", "تاکماو"] },
+      { "province": "سیهانوک‌ویل (Sihanoukville)", "cities": ["سیهانوک‌ویل", "کوه کنگ"] },
+      { "province": "سی‌ام ریپ (Siem Reap)", "cities": ["سی‌ام ریپ", "آنکور وات"] }
+    ]
+  },
+  {
+    "id": 108,
+    "country": "چین (CHINA)",
+    "provinces": [
+      { "province": "پکن (Beijing)", "cities": ["پکن", "دونگ‌چنگ", "هایدیان"] },
+      { "province": "شانگهای (Shanghai)", "cities": ["شانگهای", "پودونگ", "مین‌هانگ"] },
+      { "province": "گوانگ‌ژو (Guangzhou)", "cities": ["گوانگ‌ژو", "شنژن", "دونگ‌گوان"] },
+      { "province": "چنگدو (Chengdu)", "cities": ["چنگدو", "چونگ‌کینگ"] }
+    ]
+  },
+  {
+    "id": 111,
+    "country": "هند (INDIA)",
+    "provinces": [
+      { "province": "دهلی (Delhi)", "cities": ["دهلی نو", "جنوب دهلی", "نویدا"] },
+      { "province": "بمبئی (Mumbai)", "cities": ["بمبئی", "پونه", "ناوی مومبای"] },
+      { "province": "بنگلور (Bengaluru)", "cities": ["بنگلور", "حیدرآباد", "چنای"] }
+    ]
+  },
+  {
+    "id": 112,
+    "country": "اندونزی (INDONESIA)",
+    "provinces": [
+      { "province": "جاکارتا (Jakarta)", "cities": ["جاکارتا", "بکاسی", "تانگرنگ"] },
+      { "province": "سورابایا (Surabaya)", "cities": ["سورابایا", "مدان", "باندونگ"] },
+      { "province": "بالی (Bali)", "cities": ["دنپاسار", "کوتا", "اوبود", "سمینیاک"] }
+    ]
+  },
+  {
+    "id": 114,
+    "country": "عراق (IRAQ)",
+    "provinces": [
+      { "province": "بغداد (Baghdad)", "cities": ["بغداد", "کاظمین", "مدائن", "ابوغریب", "تاجی"] },
+      { "province": "بصره (Basra)", "cities": ["بصره", "زبیر", "فاو", "ام‌القصر"] },
+      { "province": "اربیل (Erbil)", "cities": ["اربیل", "شقلاوه", "راوندوز"] },
+      { "province": "موصل (Mosul)", "cities": ["موصل", "تلعفر", "سنجار"] },
+      { "province": "نجف (Najaf)", "cities": ["نجف", "کوفه", "حله"] }
+    ]
+  },
+  {
+    "id": 116,
+    "country": "ژاپن (JAPAN)",
+    "provinces": [
+      { "province": "توکیو (Tokyo)", "cities": ["توکیو", "شینجوکو", "شیبویا", "یوکوهاما"] },
+      { "province": "اوساکا (Osaka)", "cities": ["اوساکا", "کیوتو", "کوبه"] },
+      { "province": "ناگویا (Nagoya)", "cities": ["ناگویا", "ساپورو"] }
+    ]
+  },
+  {
+    "id": 118,
+    "country": "قزاقستان (KAZAKHSTAN)",
+    "provinces": [
+      { "province": "آستانه (Nur-Sultan)", "cities": ["آستانه", "الماتی", "شیمکند"] },
+      { "province": "آلماتی (Almaty)", "cities": ["آلماتی", "قراغندی"] }
+    ]
+  },
+  {
+    "id": 119,
+    "country": "کویت (KUWAIT)",
+    "provinces": [
+      { "province": "کویت‌سیتی (Kuwait City)", "cities": ["کویت‌سیتی", "حولی", "جهراء", "الاحمدی"] }
+    ]
+  },
+  {
+    "id": 123,
+    "country": "مالزی (MALAYSIA)",
+    "provinces": [
+      { "province": "کوالالامپور (Kuala Lumpur)", "cities": ["کوالالامپور", "پتالینگ جایا", "سوبانگ"] },
+      { "province": "جوهور باهرو (Johor Bahru)", "cities": ["جوهور باهرو", "پنانگ", "ایپوه"] }
+    ]
+  },
+  {
+    "id": 127,
+    "country": "عمان (OMAN)",
+    "provinces": [
+      { "province": "مسقط (Muscat)", "cities": ["مسقط", "صلاله", "صحار", "نزوی"] }
+    ]
+  },
+  {
+    "id": 128,
+    "country": "پاکستان (PAKISTAN)",
+    "provinces": [
+      { "province": "کراچی (Karachi)", "cities": ["کراچی", "لاهور", "فیصل‌آباد"] },
+      { "province": "اسلام‌آباد (Islamabad)", "cities": ["اسلام‌آباد", "راولپندی", "گوجرانواله"] }
+    ]
+  },
+  {
+    "id": 129,
+    "country": "فیلیپین (PHILIPPINES)",
+    "provinces": [
+      { "province": "مترو مانیل (Metro Manila)", "cities": ["مانیل", "کزون‌سیتی", "ماکاتی"] },
+      { "province": "سبو (Cebu)", "cities": ["سبو سیتی", "داوائو"] }
+    ]
+  },
+  {
+    "id": 130,
+    "country": "قطر (QATAR)",
+    "provinces": [
+      { "province": "دوحه (Doha)", "cities": ["دوحه", "الریان", "الوکره"] }
+    ]
+  },
+  {
+    "id": 131,
+    "country": "عربستان سعودی (SAUDI ARABIA)",
+    "provinces": [
+      { "province": "ریاض (Riyadh)", "cities": ["ریاض", "جده", "مکه", "مدینه"] },
+      { "province": "دمام (Dammam)", "cities": ["دمام", "الخبر", "ظهران"] }
+    ]
+  },
+  {
+    "id": 132,
+    "country": "سنگاپور (SINGAPORE)",
+    "provinces": [
+      { "province": "مرکزی (Central)", "cities": ["مارینا بی", "اورچارد", "چاینا تاون", "سنتوسا"] }
+    ]
+  },
+  {
+    "id": 133,
+    "country": "کره جنوبی (SOUTH KOREA)",
+    "provinces": [
+      { "province": "سئول (Seoul)", "cities": ["سئول", "اینچئون", "بوسان", "دئگو"] },
+      { "province": "ججو (Jeju)", "cities": ["ججو سیتی", "سوگوئیپو"] }
+    ]
+  },
+  {
+    "id": 134,
+    "country": "کره شمالی (NORTH KOREA)",
+    "provinces": [
+      { "province": "پیونگ‌یانگ (Pyongyang)", "cities": ["پیونگ‌یانگ", "نامپو"] }
+    ]
+  },
+  {
+    "id": 138,
+    "country": "تایلند (THAILAND)",
+    "provinces": [
+      { "province": "بانکوک (Bangkok)", "cities": ["بانکوک", "پاتایا", "چیانگ مای", "پوکت"] },
+      { "province": "کرابی (Krabi)", "cities": ["کرابی", "کو سمویی"] }
+    ]
+  },
+  {
+    "id": 140,
+    "country": "ترکیه (TURKEY)",
+    "provinces": [
+      { "province": "استانبول (Istanbul)", "cities": ["استانبول", "آنکارا", "ازمیر", "آنتالیا"] },
+      { "province": "بورسا (Bursa)", "cities": ["بورسا", "آدانا", "غازی‌عینتاب"] }
+    ]
+  },
+  {
+    "id": 142,
+    "country": "امارات متحده عربی (UAE)",
+    "provinces": [
+      { "province": "ابوظبی (Abu Dhabi)", "cities": ["ابوظبی", "العین", "مدینه زاید"] },
+      { "province": "دبی (Dubai)", "cities": ["دبی", "شارجه", "عجمان", "راس‌الخیمه"] }
+    ]
+  },
+  {
+    "id": 144,
+    "country": "ویتنام (VIETNAM)",
+    "provinces": [
+      { "province": "هوشی‌مین (Ho Chi Minh City)", "cities": ["هوشی‌مین", "هانوی", "دانانگ"] },
+      { "province": "هایفونگ (Hai Phong)", "cities": ["هایفونگ", "کان تو"] }
+    ]
+  },
+  {
+    "id": 145,
+    "country": "یمن (YEMEN)",
+    "provinces": [
+      {
+        "province": "صنعا (Sanaa)",
+        "cities": ["صنعا", "الحیمه", "بنی الحارث", "السبعین"]
+      },
+      {
+        "province": "عدن (Aden)",
+        "cities": ["عدن", "کریتر", "المعلا", "خور مکسر", "التواهی"]
+      },
+      {
+        "province": "تعز (Taiz)",
+        "cities": ["تعز", "المخا", "التربه", "المواسط"]
+      },
+      {
+        "province": "الحدیده (Al Hudaydah)",
+        "cities": ["الحدیده", "باجل", "الزیدیه", "المنصوریه"]
+      },
+      {
+        "province": "حضرموت (Hadramaut)",
+        "cities": ["المکلا", "سیئون", "الشیحر", "غیل باوزیر"]
+      },
+      {
+        "province": "إب (Ibb)",
+        "cities": ["إب", "یرم", "العدین", "جِبله"]
+      },
+      {
+        "province": "ذمار (Dhamar)",
+        "cities": ["ذمار", "عنس", "میفعة عنس"]
+      },
+      {
+        "province": "مأرب (Marib)",
+        "cities": ["مأرب", "الجوبة", "حریب"]
+      }
+    ]
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "id": 3001,
+    "code": "US",
+    "country": "ایالات متحده آمریکا (UNITED STATES)",
+    "provinces": [
+      { "province": "کالیفرنیا (California)", "cities": ["لس آنجلس", "سان فرانسیسکو", "سن دیگو", "ساکرامنتو"] },
+      { "province": "تگزاس (Texas)", "cities": ["هیوستون", "دالاس", "سن آنتونیو", "آستین"] },
+      { "province": "فلوریدا (Florida)", "cities": ["میامی", "اورلاندو", "تمپا", "جکسون‌ویل"] },
+      { "province": "نیویورک (New York)", "cities": ["نیویورک", "بافالو", "روچستر", "آلبانی"] }
+    ]
+  },
+  {
+    "id": 3002,
+    "code": "CA",
+    "country": "کانادا (CANADA)",
+    "provinces": [
+      { "province": "انتاریو (Ontario)", "cities": ["تورنتو", "اتاوا", "همیلتون", "میسیساگا"] },
+      { "province": "کبک (Quebec)", "cities": ["مونترال", "کبک سیتی", "لaval"] },
+      { "province": "بریتیش کلمبیا (British Columbia)", "cities": ["ونکوور", "ویکتوریا", "سورِی"] },
+      { "province": "آلبرتا (Alberta)", "cities": ["کلگری", "ادمونتون"] }
+    ]
+  },
+  {
+    "id": 3003,
+    "code": "MX",
+    "country": "مکزیک (MEXICO)",
+    "provinces": [
+      { "province": "مکزیکو سیتی (Mexico City)", "cities": ["مکزیکو سیتی", "گوادالاخارا", "مونتری", "پوئبلا"] },
+      { "province": "خالیسکو (Jalisco)", "cities": ["گوادالاخارا", "پوئرتو بایارتا"] },
+      { "province": "نوئوو لئون (Nuevo León)", "cities": ["مونتری"] }
+    ]
+  },
+  {
+    "id": 3004,
+    "code": "GT",
+    "country": "گواتمالا (GUATEMALA)",
+    "provinces": [
+      { "province": "گواتمالا (Guatemala Department)", "cities": ["گواتمالا سیتی", "میکسکو", "ویلا نوئوا"] },
+      { "province": "کِتزالتِنانگو (Quetzaltenango)", "cities": ["کِتزالتِنانگو"] }
+    ]
+  },
+  {
+    "id": 3005,
+    "code": "HN",
+    "country": "هندوراس (HONDURAS)",
+    "provinces": [
+      { "province": "فرانسیسکو مُرازان (Francisco Morazán)", "cities": ["تگوسیگالپا"] },
+      { "province": "کورتِس (Cortés)", "cities": ["سن پدرو سولا"] }
+    ]
+  },
+  {
+    "id": 3006,
+    "code": "NI",
+    "country": "نیکاراگوئه (NICARAGUA)",
+    "provinces": [
+      { "province": "ماناگوا (Managua)", "cities": ["ماناگوا"] },
+      { "province": "لئون (León)", "cities": ["لئون"] }
+    ]
+  },
+  {
+    "id": 3007,
+    "code": "CR",
+    "country": "کاستاریکا (COSTA RICA)",
+    "provinces": [
+      { "province": "سان خوزه (San José)", "cities": ["سان خوزه", "آلاخوئلا", "کارتاگو"] },
+      { "province": "لیمون (Limón)", "cities": ["پوئرتو لیمون"] }
+    ]
+  },
+  {
+    "id": 3008,
+    "code": "PA",
+    "country": "پاناما (PANAMA)",
+    "provinces": [
+      { "province": "پاناما (Panamá)", "cities": ["پاناما سیتی", "کولون"] }
+    ]
+  },
+  {
+    "id": 3009,
+    "code": "SV",
+    "country": "السالوادور (EL SALVADOR)",
+    "provinces": [
+      { "province": "سان سالوادور (San Salvador)", "cities": ["سان سالوادور", "سانتا آنا"] }
+    ]
+  },
+  {
+    "id": 3010,
+    "code": "BZ",
+    "country": "بلیز (BELIZE)",
+    "provinces": [
+      { "province": "بلیز (Belize District)", "cities": ["بلیز سیتی"] }
+    ]
+  },
+  {
+    "id": 3011,
+    "code": "BR",
+    "country": "برزیل (BRAZIL)",
+    "provinces": [
+      { "province": "سائوپائولو (São Paulo)", "cities": ["سائوپائولو", "ریو دو ژانیرو", "سائو گونسالو"] },
+      { "province": "ریو دو ژانیرو (Rio de Janeiro)", "cities": ["ریو دو ژانیرو", "نیتروی"] },
+      { "province": "میناس ژرایس (Minas Gerais)", "cities": ["بلو هوریزونته"] },
+      { "province": "آمازوناس (Amazonas)", "cities": ["مانائوس"] }
+    ]
+  },
+  {
+    "id": 3012,
+    "code": "AR",
+    "country": "آرژانتین (ARGENTINA)",
+    "provinces": [
+      { "province": "بوئنوس آیرس (Buenos Aires)", "cities": ["بوئنوس آیرس", "کوردوبا", "روساریو"] },
+      { "province": "کوردوبا (Córdoba)", "cities": ["کوردوبا"] }
+    ]
+  },
+  {
+    "id": 3013,
+    "code": "CL",
+    "country": "شیلی (CHILE)",
+    "provinces": [
+      { "province": "سانتیاگو (Santiago Metropolitan)", "cities": ["سانتیاگو", "والپارایزو", "کونسپسیون"] }
+    ]
+  },
+  {
+    "id": 3014,
+    "code": "CO",
+    "country": "کلمبیا (COLOMBIA)",
+    "provinces": [
+      { "province": "بوگوتا (Bogotá)", "cities": ["بوگوتا"] },
+      { "province": "آنتیوکیا (Antioquia)", "cities": ["مدلین"] },
+      { "province": "وایِه دل کائوکا (Valle del Cauca)", "cities": ["کالی"] }
+    ]
+  },
+  {
+    "id": 3015,
+    "code": "PE",
+    "country": "پرو (PERU)",
+    "provinces": [
+      { "province": "لیما (Lima)", "cities": ["لیما", "آرِکیپا", "تروخیو"] },
+      { "province": "کوسکو (Cusco)", "cities": ["کوسکو", "ماچوپیچو"] }
+    ]
+  },
+  {
+    "id": 3016,
+    "code": "VE",
+    "country": "ونزوئلا (VENEZUELA)",
+    "provinces": [
+      { "province": "کاراکاس (Distrito Capital)", "cities": ["کاراکاس", "ماراکایبو", "والنسیا"] }
+    ]
+  },
+  {
+    "id": 3017,
+    "code": "EC",
+    "country": "اکوادور (ECUADOR)",
+    "provinces": [
+      { "province": "پیچینچا (Pichincha)", "cities": ["کیتو"] },
+      { "province": "گوایاس (Guayas)", "cities": ["گوایاکیل"] }
+    ]
+  },
+  {
+    "id": 3018,
+    "code": "BO",
+    "country": "بولیوی (BOLIVIA)",
+    "provinces": [
+      { "province": "لاپاز (La Paz)", "cities": ["لاپاز", "ال آلتو"] },
+      { "province": "سانتا کروز (Santa Cruz)", "cities": ["سانتا کروز د لا سیرا"] }
+    ]
+  },
+  {
+    "id": 3019,
+    "code": "PY",
+    "country": "پاراگوئه (PARAGUAY)",
+    "provinces": [
+      { "province": "آسونسیون (Asunción)", "cities": ["آسونسیون", "سیوداد دل استه"] }
+    ]
+  },
+  {
+    "id": 3020,
+    "code": "UY",
+    "country": "اروگوئه (URUGUAY)",
+    "provinces": [
+      { "province": "مونته‌ویدئو (Montevideo)", "cities": ["مونته‌ویدئو"] }
+    ]
+  },
+  {
+    "id": 3021,
+    "code": "CU",
+    "country": "کوبا (CUBA)",
+    "provinces": [
+      { "province": "هاوانا (La Habana)", "cities": ["هاوانا", "سانتیاگو د کوبا"] }
+    ]
+  },
+  {
+    "id": 3022,
+    "code": "DO",
+    "country": "جمهوری دومینیکن (DOMINICAN REPUBLIC)",
+    "provinces": [
+      { "province": "سانتو دومینگو (Santo Domingo)", "cities": ["سانتو دومینگو", "سانتیاگو د لوس کابالروس"] }
+    ]
+  },
+  {
+    "id": 3023,
+    "code": "HT",
+    "country": "هائیتی (HAITI)",
+    "provinces": [
+      { "province": "اوئست (Ouest)", "cities": ["پورتو پرنس"] }
+    ]
+  },
+  {
+    "id": 3024,
+    "code": "JM",
+    "country": "جامائیکا (JAMAICA)",
+    "provinces": [
+      { "province": "کینگستون (Kingston)", "cities": ["کینگستون", "مونtego بی"] }
+    ]
+  },
+  {
+    "id": 3025,
+    "code": "TT",
+    "country": "ترینیداد و توباگو (TRINIDAD AND TOBAGO)",
+    "provinces": [
+      { "province": "پورت آو اسپین (Port of Spain)", "cities": ["پورت آو اسپین", "سان فرناندو"] }
+    ]
+  },
+  {
+    "id": 3026,
+    "code": "BB",
+    "country": "باربادوس (BARBADOS)",
+    "provinces": [
+      { "province": "بریج‌تاون (Bridgetown)", "cities": ["بریج‌تاون"] }
+    ]
+  },
+  {
+    "id": 3027,
+    "code": "BS",
+    "country": "باهاما (BAHAMAS)",
+    "provinces": [
+      { "province": "ناسائو (Nassau)", "cities": ["ناسائو", "فری‌پورت"] }
+    ]
+  },
+  {
+    "id": 3028,
+    "code": "GD",
+    "country": "گرانادا (GRENADA)",
+    "provinces": [
+      { "province": "سنت جورجز (Saint George's)", "cities": ["سنت جورجز"] }
+    ]
+  },
+  {
+    "id": 3029,
+    "code": "AG",
+    "country": "آنتیگوا و باربودا (ANTIGUA AND BARBUDA)",
+    "provinces": [
+      { "province": "سنت جانز (Saint John's)", "cities": ["سنت جانز"] }
+    ]
+  },
+  {
+    "id": 3030,
+    "code": "LC",
+    "country": "سنت لوسیا (SAINT LUCIA)",
+    "provinces": [
+      { "province": "کاستریس (Castries)", "cities": ["کاستریس"] }
+    ]
+  }
+]

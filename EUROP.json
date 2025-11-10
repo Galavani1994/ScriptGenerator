@@ -1,0 +1,369 @@
+[
+  {
+    "id": 200,
+    "code": "AL",
+    "country": "آلبانی (ALBANIA)",
+    "provinces": [
+      { "province": "تیرانا (Tirana)", "cities": ["تیرانا", "دورس", "ولوره"] }
+    ]
+  },
+  {
+    "id": 201,
+    "code": "AD",
+    "country": "آندورا (ANDORRA)",
+    "provinces": [
+      { "province": "آندورا لا ولا (Andorra la Vella)", "cities": ["آندورا لا ولا"] }
+    ]
+  },
+  {
+    "id": 202,
+    "code": "AT",
+    "country": "اتریش (AUSTRIA)",
+    "provinces": [
+      { "province": "وین (Vienna)", "cities": ["وین", "گراتس", "لینتس", "سالزبورگ", "اینسبروک"] },
+      { "province": "تیrol (Tyrol)", "cities": ["اینسبروک"] }
+    ]
+  },
+  {
+    "id": 203,
+    "code": "BY",
+    "country": "بلاروس (BELARUS)",
+    "provinces": [
+      { "province": "مینسک (Minsk)", "cities": ["مینسک", "گومل", "موگیلف", "ویتبسک"] }
+    ]
+  },
+  {
+    "id": 204,
+    "code": "BE",
+    "country": "بلژیک (BELGIUM)",
+    "provinces": [
+      { "province": "بروکسل (Brussels)", "cities": ["بروکسل", "آنتورپ", "گنت", "بروژ", "لیژ"] },
+      { "province": "فلاندرز (Flanders)", "cities": ["آنتورپ", "گنت"] }
+    ]
+  },
+  {
+    "id": 205,
+    "code": "BA",
+    "country": "بوسنی و هرزگوین (BOSNIA AND HERZEGOVINA)",
+    "provinces": [
+      { "province": "سارایوو (Sarajevo)", "cities": ["سارایوو", "بانجا لوکا", "موستار", "توزلا"] }
+    ]
+  },
+  {
+    "id": 206,
+    "code": "BG",
+    "country": "بلغارستان (BULGARIA)",
+    "provinces": [
+      { "province": "صوفیه (Sofia)", "cities": ["صوفیه", "پلوودیو", "وارنا", "بورگاس"] }
+    ]
+  },
+  {
+    "id": 207,
+    "code": "HR",
+    "country": "کرواسی (CROATIA)",
+    "provinces": [
+      { "province": "زاگرب (Zagreb)", "cities": ["زاگرب", "اسپلیت", "رییکا", "دوبرونیک"] }
+    ]
+  },
+  {
+    "id": 208,
+    "code": "CZ",
+    "country": "جمهوری چک (CZECH REPUBLIC)",
+    "provinces": [
+      { "province": "پراگ (Prague)", "cities": ["پراگ", "برنو", "اوستراوا", "پیلزن"] }
+    ]
+  },
+  {
+    "id": 209,
+    "code": "DK",
+    "country": "دانمارک (DENMARK)",
+    "provinces": [
+      { "province": "کپنهاگ (Copenhagen)", "cities": ["کپنهاگ", "آرهوس", "اودنسه", "آلبورگ"] }
+    ]
+  },
+  {
+    "id": 210,
+    "code": "EE",
+    "country": "استونی (ESTONIA)",
+    "provinces": [
+      { "province": "تالین (Tallinn)", "cities": ["تالین", "تارتو", "پارنو"] }
+    ]
+  },
+  {
+    "id": 211,
+    "code": "FI",
+    "country": "فنلاند (FINLAND)",
+    "provinces": [
+      { "province": "هلسینکی (Helsinki)", "cities": ["هلسینکی", "اسپو", "تامپره", "تورکو", "وانتا"] }
+    ]
+  },
+  {
+    "id": 212,
+    "code": "FR",
+    "country": "فرانسه (FRANCE)",
+    "provinces": [
+      { "province": "پاریس (Île-de-France)", "cities": ["پاریس", "ورسی", "بولونی-بیانکور"] },
+      { "province": "پرووانس (Provence)", "cities": ["مارسی", "نیس", "تولون"] },
+      { "province": "لیون (Auvergne-Rhône-Alpes)", "cities": ["لیون", "گرنوبل"] },
+      { "province": "بوردو (Nouvelle-Aquitaine)", "cities": ["بوردو"] }
+    ]
+  },
+  {
+    "id": 213,
+    "code": "DE",
+    "country": "آلمان (GERMANY)",
+    "provinces": [
+      { "province": "برلین (Berlin)", "cities": ["برلین"] },
+      { "province": "بایرن (Bavaria)", "cities": ["مونیخ", "نورنبرگ", "آگسبورگ"] },
+      { "province": "هامبورگ (Hamburg)", "cities": ["هامبورگ"] },
+      { "province": "نوردراین-وستفالن (North Rhine-Westphalia)", "cities": ["کلن", "دوسلدورف", "دورتموند", "اسن"] }
+    ]
+  },
+  {
+    "id": 214,
+    "code": "GR",
+    "country": "یونان (GREECE)",
+    "provinces": [
+      { "province": "آتن (Attica)", "cities": ["آتن", "پیرئوس", "تسالونیکی"] },
+      { "province": "جزایر اژه (Aegean Islands)", "cities": ["رودس", "سانتورینی", "میکونوس", "کرت"] }
+    ]
+  },
+  {
+    "id": 215,
+    "code": "HU",
+    "country": "مجارستان (HUNGARY)",
+    "provinces": [
+      { "province": "بوداپست (Budapest)", "cities": ["بوداپست", "دبرسن", "سگد", "میشکولتس"] }
+    ]
+  },
+  {
+    "id": 216,
+    "code": "IS",
+    "country": "ایسلند (ICELAND)",
+    "provinces": [
+      { "province": "ریکیاویک (Reykjavík)", "cities": ["ریکیاویک", "کوپاووگور", "هافنارفیوردور"] }
+    ]
+  },
+  {
+    "id": 217,
+    "code": "IE",
+    "country": "ایرلند (IRELAND)",
+    "provinces": [
+      { "province": "دوبلین (Dublin)", "cities": ["دوبلین", "کرک", "گالوی", "لیمريك"] }
+    ]
+  },
+  {
+    "id": 218,
+    "code": "IT",
+    "country": "ایتالیا (ITALY)",
+    "provinces": [
+      { "province": "رم (Lazio)", "cities": ["رم", "میلان", "ناپل", "تورین", "جنوا"] },
+      { "province": "لومباردی (Lombardy)", "cities": ["میلان", "برشا", "برگامو"] },
+      { "province": "ونیز (Veneto)", "cities": ["ونیز", "ورونا", "پادوا"] },
+      { "province": "فلورانس (Tuscany)", "cities": ["فلورانس", "پیزا", "سیه‌نا"] }
+    ]
+  },
+  {
+    "id": 219,
+    "code": "LV",
+    "country": "لتونی (LATVIA)",
+    "provinces": [
+      { "province": "ریگا (Riga)", "cities": ["ریگا", "دائوگاوپیلس", "لیپایا"] }
+    ]
+  },
+  {
+    "id": 220,
+    "code": "LT",
+    "country": "لیتوانی (LITHUANIA)",
+    "provinces": [
+      { "province": "ویلنیوس (Vilnius)", "cities": ["ویلنیوس", "کاوناس", "کلایپدا"] }
+    ]
+  },
+  {
+    "id": 221,
+    "code": "LU",
+    "country": "لوکزامبورگ (LUXEMBOURG)",
+    "provinces": [
+      { "province": "لوکزامبورگ (Luxembourg City)", "cities": ["لوکزامبورگ"] }
+    ]
+  },
+  {
+    "id": 222,
+    "code": "MT",
+    "country": "مالت (MALTA)",
+    "provinces": [
+      { "province": "والتا (Valletta)", "cities": ["والتا", "بیرکیرکارا", "موستا"] }
+    ]
+  },
+  {
+    "id": 223,
+    "code": "MD",
+    "country": "مولداوی (MOLDOVA)",
+    "provinces": [
+      { "province": "کیشیناو (Chișinău)", "cities": ["کیشیناو", "تیراسپول", "بالتی"] }
+    ]
+  },
+  {
+    "id": 224,
+    "code": "MC",
+    "country": "موناکو (MONACO)",
+    "provinces": [
+      { "province": "موناکو (Monaco)", "cities": ["موناکو", "مونته‌کارلو"] }
+    ]
+  },
+  {
+    "id": 225,
+    "code": "ME",
+    "country": "مونته‌نگرو (MONTENEGRO)",
+    "provinces": [
+      { "province": "پودگوریتسا (Podgorica)", "cities": ["پودگوریتسا", "نیکشیچ", "بودوا"] }
+    ]
+  },
+  {
+    "id": 226,
+    "code": "NL",
+    "country": "هلند (NETHERLANDS)",
+    "provinces": [
+      { "province": "آمستردام (North Holland)", "cities": ["آمستردام", "روتردام", "لاهه", "اوترخت"] },
+      { "province": "روتردام (South Holland)", "cities": ["روتردام", "لاهه"] }
+    ]
+  },
+  {
+    "id": 227,
+    "code": "MK",
+    "country": "مقدونیه شمالی (NORTH MACEDONIA)",
+    "provinces": [
+      { "province": "اسکوپیه (Skopje)", "cities": ["اسکوپیه", "بیتولا", "کومانوو"] }
+    ]
+  },
+  {
+    "id": 228,
+    "code": "NO",
+    "country": "نروژ (NORWAY)",
+    "provinces": [
+      { "province": "اسلو (Oslo)", "cities": ["اسلو", "برگن", "تروندهایم", "استاوانگر"] }
+    ]
+  },
+  {
+    "id": 229,
+    "code": "PL",
+    "country": "لهستان (POLAND)",
+    "provinces": [
+      { "province": "ورشو (Masovian)", "cities": ["ورشو", "کراکوف", "وروتسواف", "گدانسک", "پوزنان"] },
+      { "province": "کراکوف (Lesser Poland)", "cities": ["کراکوف"] }
+    ]
+  },
+  {
+    "id": 230,
+    "code": "PT",
+    "country": "پرتغال (PORTUGAL)",
+    "provinces": [
+      { "province": "لیسبون (Lisbon)", "cities": ["لیسبون", "پورتو", "ویلا نوا د گایا"] },
+      { "province": "الگاروه (Algarve)", "cities": ["فارو", "لاگه"] }
+    ]
+  },
+  {
+    "id": 231,
+    "code": "RO",
+    "country": "رومانی (ROMANIA)",
+    "provinces": [
+      { "province": "بخارست (Bucharest)", "cities": ["بخارست", "کلوژ-ناپوکا", "تیمیشوارا", "یاشی"] }
+    ]
+  },
+  {
+    "id": 232,
+    "code": "RU",
+    "country": "روسیه (RUSSIA)",
+    "provinces": [
+      { "province": "مسکو (Moscow)", "cities": ["مسکو", "سن‌پترزبورگ", "نووسیبیرسک", "یکاترینبورگ"] },
+      { "province": "سن‌پترزبورگ (Saint Petersburg)", "cities": ["سن‌پترزبورگ"] },
+      { "province": "تاتارستان (Tatarstan)", "cities": ["کازان"] }
+    ]
+  },
+  {
+    "id": 233,
+    "code": "SM",
+    "country": "سان مارینو (SAN MARINO)",
+    "provinces": [
+      { "province": "سان مارینو (San Marino)", "cities": ["سان مارینو"] }
+    ]
+  },
+  {
+    "id": 234,
+    "code": "RS",
+    "country": "صربستان (SERBIA)",
+    "provinces": [
+      { "province": "بلگراد (Belgrade)", "cities": ["بلگراد", "نوی ساد", "نیش"] }
+    ]
+  },
+  {
+    "id": 235,
+    "code": "SK",
+    "country": "اسلواکی (SLOVAKIA)",
+    "provinces": [
+      { "province": "براتیسلاوا (Bratislava)", "cities": ["براتیسلاوا", "کوشیتسه"] }
+    ]
+  },
+  {
+    "id": 236,
+    "code": "SI",
+    "country": "اسلوونی (SLOVENIA)",
+    "provinces": [
+      { "province": "لیوبلیانا (Ljubljana)", "cities": ["لیوبلیانا", "ماریبور"] }
+    ]
+  },
+  {
+    "id": 237,
+    "code": "ES",
+    "country": "اسپانیا (SPAIN)",
+    "provinces": [
+      { "province": "مادرید (Madrid)", "cities": ["مادرید", "بارسلون", "والنسیا", "سویا", "مالاگا"] },
+      { "province": "کاتالونیا (Catalonia)", "cities": ["بارسلون", "ژیرونا"] },
+      { "province": "اندلس (Andalusia)", "cities": ["سویا", "مالاگا", "گرانادا"] }
+    ]
+  },
+  {
+    "id": 238,
+    "code": "SE",
+    "country": "سوئد (SWEDEN)",
+    "provinces": [
+      { "province": "استکهلم (Stockholm)", "cities": ["استکهلم", "گوتنبرگ", "مالمو", "اوپسالا"] }
+    ]
+  },
+  {
+    "id": 239,
+    "code": "CH",
+    "country": "سوئیس (SWITZERLAND)",
+    "provinces": [
+      { "province": "زوریخ (Zürich)", "cities": ["زوریخ", "ژنو", "بازل", "برن", "لوزان"] },
+      { "province": "برن (Bern)", "cities": ["برن"] }
+    ]
+  },
+  {
+    "id": 240,
+    "code": "UA",
+    "country": "اوکراین (UKRAINE)",
+    "provinces": [
+      { "province": "کی‌یف (Kyiv)", "cities": ["کی‌یف", "خارکف", "اودسا", "دنپرو", "لویو"] }
+    ]
+  },
+  {
+    "id": 241,
+    "code": "GB",
+    "country": "بریتانیا (UNITED KINGDOM)",
+    "provinces": [
+      { "province": "لندن (Greater London)", "cities": ["لندن", "منچستر", "بیرمنگام", "لیورپول", "ادینبرو"] },
+      { "province": "اسکاتلند (Scotland)", "cities": ["ادینبرو", "گلاسکو"] },
+      { "province": "ولز (Wales)", "cities": ["کاردیف"] },
+      { "province": "ایرلند شمالی (Northern Ireland)", "cities": ["بلفاست"] }
+    ]
+  },
+  {
+    "id": 242,
+    "code": "VA",
+    "country": "واتیکان (VATICAN CITY)",
+    "provinces": [
+      { "province": "واتیکان (Vatican City)", "cities": ["واتیکان"] }
+    ]
+  }
+]

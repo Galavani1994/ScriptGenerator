@@ -1,0 +1,252 @@
+[
+  {
+    "id": 2001,
+    "code": "DZ",
+    "country": "الجزایر (ALGERIA)",
+    "provinces": [
+      { "province": "الجزیره (Algiers)", "cities": ["الجزیره", "وهران", "قسنطینه", "عنابه"] },
+      { "province": "وهران (Oran)", "cities": ["وهران", "مستغانم"] }
+    ]
+  },
+  {
+    "id": 2002,
+    "code": "EG",
+    "country": "مصر (EGYPT)",
+    "provinces": [
+      { "province": "قاهره (Cairo)", "cities": ["قاهره", "جیزه", "شبرا"] },
+      { "province": "اسکندریه (Alexandria)", "cities": ["اسکندریه"] },
+      { "province": "جیزه (Giza)", "cities": ["جیزه", "اهرام جیزه"] },
+      { "province": "اسوان (Aswan)", "cities": ["اسوان", "ابو سیمبل"] }
+    ]
+  },
+  {
+    "id": 2003,
+    "code": "LY",
+    "country": "لیبی (LIBYA)",
+    "provinces": [
+      { "province": "طرابلس (Tripoli)", "cities": ["طرابلس", "مصراته"] },
+      { "province": "بنغازی (Benghazi)", "cities": ["بنغازی", "درنه"] }
+    ]
+  },
+  {
+    "id": 2004,
+    "code": "MA",
+    "country": "مراکش (MOROCCO)",
+    "provinces": [
+      { "province": "کازابلانکا (Casablanca)", "cities": ["کازابلانکا", "رباط", "فاس", "مراكش"] },
+      { "province": "مراكش (Marrakech)", "cities": ["مراكش", "اگادیر", "طنجه"] }
+    ]
+  },
+  {
+    "id": 2005,
+    "code": "TN",
+    "country": "تونس (TUNISIA)",
+    "provinces": [
+      { "province": "تونس (Tunis)", "cities": ["تونس", "سوسه", "صفاقس", "قابس"] },
+      { "province": "جزیره جربه (Djerba)", "cities": ["حومة السوق"] }
+    ]
+  },
+  {
+    "id": 2006,
+    "code": "ET",
+    "country": "اتیوپی (ETHIOPIA)",
+    "provinces": [
+      { "province": "آدیس آبابا (Addis Ababa)", "cities": ["آدیس آبابا"] },
+      { "province": "اورومیا (Oromia)", "cities": ["آدوا", "دبره زیت"] },
+      { "province": "آمهارا (Amhara)", "cities": ["بحر دار", "گوندار"] }
+    ]
+  },
+  {
+    "id": 2007,
+    "code": "SO",
+    "country": "سومالی (SOMALIA)",
+    "provinces": [
+      { "province": "مقدیشو (Mogadishu)", "cities": ["مقدیشو"] },
+      { "province": "هرجيسا (Hargeisa)", "cities": ["هرجيسا"] }
+    ]
+  },
+  {
+    "id": 2008,
+    "code": "DJ",
+    "country": "جیبوتی (DJIBOUTI)",
+    "provinces": [
+      { "province": "جیبوتی (Djibouti City)", "cities": ["جیبوتی"] }
+    ]
+  },
+  {
+    "id": 2009,
+    "code": "ER",
+    "country": "اریتره (ERITREA)",
+    "provinces": [
+      { "province": "آسمره (Asmara)", "cities": ["آسمره", "مصوع"] }
+    ]
+  },
+  {
+    "id": 2010,
+    "code": "NG",
+    "country": "نیجریه (NIGERIA)",
+    "provinces": [
+      { "province": "لاگوس (Lagos)", "cities": ["لاگوس", "ایکجا", "ایبادان"] },
+      { "province": "ابوجا (Abuja)", "cities": ["ابوجا"] },
+      { "province": "کانو (Kano)", "cities": ["کانو"] },
+      { "province": "پورت هارکورت (Port Harcourt)", "cities": ["پورت هارکورت"] }
+    ]
+  },
+  {
+    "id": 2011,
+    "code": "GH",
+    "country": "غنا (GHANA)",
+    "provinces": [
+      { "province": "آکرا (Accra)", "cities": ["آکرا", "کوماسی", "تاماله"] }
+    ]
+  },
+  {
+    "id": 2012,
+    "code": "SN",
+    "country": "سنگال (SENEGAL)",
+    "provinces": [
+      { "province": "داکار (Dakar)", "cities": ["داکار", "تیس"] }
+    ]
+  },
+  {
+    "id": 2013,
+    "code": "CI",
+    "country": "ساحل عاج (IVORY COAST)",
+    "provinces": [
+      { "province": "آبیجان (Abidjan)", "cities": ["آبیجان", "یاموسوکرو"] }
+    ]
+  },
+  {
+    "id": 2014,
+    "code": "ML",
+    "country": "مالی (MALI)",
+    "provinces": [
+      { "province": "باماکو (Bamako)", "cities": ["باماکو", "تیمبوکتو"] }
+    ]
+  },
+  {
+    "id": 2015,
+    "code": "CD",
+    "country": "کنگو (دموکراتیک) (DEMOCRATIC REPUBLIC OF CONGO)",
+    "provinces": [
+      { "province": "کینشاسا (Kinshasa)", "cities": ["کینشاسا"] },
+      { "province": "لوبومباشی (Lubumbashi)", "cities": ["لوبومباشی"] },
+      { "province": "مبوجیمایی (Mbuji-Mayi)", "cities": ["مبوجیمایی"] }
+    ]
+  },
+  {
+    "id": 2016,
+    "code": "CG",
+    "country": "کنگو (CONGO)",
+    "provinces": [
+      { "province": "برازاویل (Brazzaville)", "cities": ["برازاویل", "پوانت نوآر"] }
+    ]
+  },
+  {
+    "id": 2017,
+    "code": "GA",
+    "country": "گابن (GABON)",
+    "provinces": [
+      { "province": "لیبرویل (Libreville)", "cities": ["لیبرویل", "پورت جنتیل"] }
+    ]
+  },
+  {
+    "id": 2018,
+    "code": "CM",
+    "country": "کامرون (CAMEROON)",
+    "provinces": [
+      { "province": "یاونده (Yaoundé)", "cities": ["یاونده", "دوآلا"] }
+    ]
+  },
+  {
+    "id": 2019,
+    "code": "CF",
+    "country": "آفریقای مرکزی (CENTRAL AFRICAN REPUBLIC)",
+    "provinces": [
+      { "province": "بانگی (Bangui)", "cities": ["بانگی"] }
+    ]
+  },
+  {
+    "id": 2020,
+    "code": "KE",
+    "country": "کنیا (KENYA)",
+    "provinces": [
+      { "province": "نایروبی (Nairobi)", "cities": ["نایروبی", "مومباسا", "ناکورو", "کیسومو"] }
+    ]
+  },
+  {
+    "id": 2021,
+    "code": "TZ",
+    "country": "تانزانیا (TANZANIA)",
+    "provinces": [
+      { "province": "دارالسلام (Dar es Salaam)", "cities": ["دارالسلام", "آروشا", "زنگبار"] },
+      { "province": "دودوما (Dodoma)", "cities": ["دودوما"] }
+    ]
+  },
+  {
+    "id": 2022,
+    "code": "UG",
+    "country": "اوگاندا (UGANDA)",
+    "provinces": [
+      { "province": "کمپالا (Kampala)", "cities": ["کمپالا", "جینجا"] }
+    ]
+  },
+  {
+    "id": 2023,
+    "code": "RW",
+    "country": "رواندا (RWANDA)",
+    "provinces": [
+      { "province": "کیگالی (Kigali)", "cities": ["کیگالی"] }
+    ]
+  },
+  {
+    "id": 2024,
+    "code": "BI",
+    "country": "بوروندی (BURUNDI)",
+    "provinces": [
+      { "province": "گیتگا (Gitega)", "cities": ["گیتگا", "بوجومبورا"] }
+    ]
+  },
+  {
+    "id": 2025,
+    "code": "ZA",
+    "country": "آفریقای جنوبی (SOUTH AFRICA)",
+    "provinces": [
+      { "province": "ژوهانسبورگ (Gauteng)", "cities": ["ژوهانسبورگ", "پرتوریا", "سووتو"] },
+      { "province": "کیپ‌تاون (Western Cape)", "cities": ["کیپ‌تاون", "استلنبوش"] },
+      { "province": "دوربان (KwaZulu-Natal)", "cities": ["دوربان", "پیترماریتسبورگ"] }
+    ]
+  },
+  {
+    "id": 2026,
+    "code": "ZM",
+    "country": "زامبیا (ZAMBIA)",
+    "provinces": [
+      { "province": "لوساکا (Lusaka)", "cities": ["لوساکا", "ندولا"] }
+    ]
+  },
+  {
+    "id": 2027,
+    "code": "ZW",
+    "country": "زیمبابوه (ZIMBABWE)",
+    "provinces": [
+      { "province": "هراره (Harare)", "cities": ["هراره", "بولاوایو"] }
+    ]
+  },
+  {
+    "id": 2028,
+    "code": "BW",
+    "country": "بوتسوانا (BOTSWANA)",
+    "provinces": [
+      { "province": "گابورون (Gaborone)", "cities": ["گابورون", "فرانسیس‌تاون"] }
+    ]
+  },
+  {
+    "id": 2029,
+    "code": "NA",
+    "country": "نامیبیا (NAMIBIA)",
+    "provinces": [
+      { "province": "ویندهوک (Windhoek)", "cities": ["ویندهوک", "سواکوپموند", "والویس بی"] }
+    ]
+  }
+]

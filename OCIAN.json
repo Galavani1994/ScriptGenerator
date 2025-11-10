@@ -1,0 +1,184 @@
+[
+  {
+    "id": 4000,
+    "code": "AU",
+    "country": "استرالیا (AUSTRALIA)",
+    "provinces": [
+      {
+        "province": "نیو ساوت ولز (New South Wales)",
+        "cities": ["سیدنی", "نیوکاسل", "ولونگونگ", "سنترال کوست"]
+      },
+      {
+        "province": "ویکتوریا (Victoria)",
+        "cities": ["ملبورن", "جیلانگ", "بالارات", "بندایگو"]
+      },
+      {
+        "province": "کوینزلند (Queensland)",
+        "cities": ["بریزبن", "گلد کوست", "سان‌شاین کوست", "کایرنز", "تاونزویل"]
+      },
+      {
+        "province": "استرالیای غربی (Western Australia)",
+        "cities": ["پرث", "فریمانتل", "البانی"]
+      },
+      {
+        "province": "استرالیای جنوبی (South Australia)",
+        "cities": ["آدلاید", "موت لورا"]
+      },
+      {
+        "province": "تاسمانی (Tasmania)",
+        "cities": ["هوبارت", "لانسستون"]
+      }
+    ]
+  },
+  {
+    "id": 4001,
+    "code": "NZ",
+    "country": "نیوزیلند (NEW ZEALAND)",
+    "provinces": [
+      {
+        "province": "اوکلند (Auckland)",
+        "cities": ["اوکلند", "نورث شور", "وایتاکره"]
+      },
+      {
+        "province": "ولینگتون (Wellington)",
+        "cities": ["ولینگتون", "پوریریوا", "لوئر هات"]
+      },
+      {
+        "province": "کرایست‌چرچ (Christchurch)",
+        "cities": ["کرایست‌چرچ", "رولستون"]
+      },
+      {
+        "province": "کوئینزتاون (Queenstown)",
+        "cities": ["کوئینزتاون", "واناکا"]
+      },
+      {
+        "province": "همیلتون (Hamilton)",
+        "cities": ["همیلتون", "تاورانگا"]
+      }
+    ]
+  },
+  {
+    "id": 4002,
+    "code": "FJ",
+    "country": "فیجی (FIJI)",
+    "provinces": [
+      {
+        "province": "ویتی لوو (Viti Levu)",
+        "cities": ["سووا", "نادی", "لوتوکا", "لائوتوکا"]
+      },
+      {
+        "province": "وانوا لوو (Vanua Levu)",
+        "cities": ["لاباسا", "ساووساوو"]
+      }
+    ]
+  },
+  {
+    "id": 4003,
+    "code": "PG",
+    "country": "پاپوا گینه نو (PAPUA NEW GUINEA)",
+    "provinces": [
+      {
+        "province": "پورت مورزبی (National Capital District)",
+        "cities": ["پورت مورزبی"]
+      },
+      {
+        "province": "لائه (Lae)",
+        "cities": ["لائه", "مادانگ", "ماونت هاگن"]
+      },
+      {
+        "province": "گوروکا (Goroka)",
+        "cities": ["گوروکا"]
+      }
+    ]
+  },
+  {
+    "id": 4004,
+    "code": "SB",
+    "country": "جزایر سلیمان (SOLOMON ISLANDS)",
+    "provinces": [
+      {
+        "province": "هونیارا (Honiara)",
+        "cities": ["هونیارا"]
+      },
+      {
+        "province": "غرب (Western Province)",
+        "cities": ["گیزو"]
+      },
+      {
+        "province": "مالایتا (Malaita)",
+        "cities": ["آوکی"]
+      }
+    ]
+  },
+  {
+    "id": 4005,
+    "code": "VU",
+    "country": "وانواتو (VANUATU)",
+    "provinces": [
+      {
+        "province": "پورت ویلا (Port Vila)",
+        "cities": ["پورت ویلا"]
+      },
+      {
+        "province": "لوگان‌ویل (Luganville)",
+        "cities": ["لوگان‌ویل"]
+      }
+    ]
+  },
+  {
+    "id": 4006,
+    "code": "WS",
+    "country": "ساموآ (SAMOA)",
+    "provinces": [
+      {
+        "province": "آپیا (Apia)",
+        "cities": ["آپیا", "سالل‌لوگا"]
+      }
+    ]
+  },
+  {
+    "id": 4007,
+    "code": "TO",
+    "country": "تونگا (TONGA)",
+    "provinces": [
+      {
+        "province": "نوکوعالوفا (Nukuʻalofa)",
+        "cities": ["نوکوعالوفا"]
+      },
+      {
+        "province": "وانگا (Vavaʻu)",
+        "cities": ["نئیا فو"]
+      }
+    ]
+  },
+  {
+    "id": 4008,
+    "code": "MH",
+    "country": "جزایر مارشال (MARSHALL ISLANDS)",
+    "provinces": [
+      {
+        "province": "ماجورو (Majuro)",
+        "cities": ["ماجورو"]
+      },
+      {
+        "province": "کوجالین (Kwajalein)",
+        "cities": ["ابای"]
+      }
+    ]
+  },
+  {
+    "id": 4009,
+    "code": "KI",
+    "country": "کیریباتی (KIRIBATI)",
+    "provinces": [
+      {
+        "province": "تاراوا جنوبی (South Tarawa)",
+        "cities": ["تاراوا جنوبی", "بتئیو"]
+      },
+      {
+        "province": "کیری‌تیماتی (Kiritimati)",
+        "cities": ["لندن", "تبواِران"]
+      }
+    ]
+  }
+]
